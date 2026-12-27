@@ -75,7 +75,7 @@ configure<RunPaperExtension> {
     folia.registerTask()
 }
 
-val testVersion = "26.4"
+val testVersion = "26.4.1"
 val testJavaVersion = 25
 
 tasks.withType<RunServer> {
